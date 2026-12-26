@@ -1,37 +1,33 @@
 {
-	"geode": "6.1.0",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "scarlet.utils",
-	"name": "Scarlet Utils",
-	"version": "v2.5.5",
-	"developer": "scarlet",
-	"description": "Tools for botting and showcasing.",
-	"tags": ["cheat","gameplay","utility"],
-	"links": {
-		"community": "https://discord.gg/FJbsfxsbWb",
-		"source": "https://github.com/Mefistic/scarletutils"
-	},
-	"settings": {
-		"scarlet.utils/menu": {
-			"name": "Show Menu",
-			"type": "keybind",
-			"default": "F",
-			"migrate-from": "scarlet.utils/menu",
-			"category": "universal"
-		}
-	},
-	"resources": {
-		"sprites": [
-			"resources/*.png"
-		],
-		"files": [
-			"resources/*.ttf"
-		]
-	},
-	"dependencies": { "geode.node-ids": ">=1.24.1" }
+  "geode": "6.1.0",
+  "gd": { "ios": "2.2091" },
+  "id": "scarlet.V2-utils",
+  "version": "v36.0.0",
+  "name": "scarlet Utils V2",
+  "developer": "Scarlet",
+  "description": "Noclip, autoclicker and control utilities",
+  "dependencies": {
+    "geode.node-ids": ">=v1.21.0"
+  },
+  "resources": {
+    "files": ["resources/*.png"]
+  },
+  "settings": {
+    "prevent-death": { "type": "bool", "name": "Prevent Death (Practice)", "default": false },
+    "flip-on-death": { "type": "bool", "name": "Flip Input On Death", "default": false },
+    "click-green-orbs": { "type": "bool", "name": "Click Green Dash Orbs", "default": false },
+    "click-black-orbs": { "type": "bool", "name": "Click Black Orbs", "default": false },
+    "straight-fly": { "type": "bool", "name": "Auto Straight Fly", "default": false },
+    "straight-ufo": { "type": "bool", "name": "Auto Straight UFO", "default": false },
+    "slope-spam": { "type": "bool", "name": "Slope Wave Spam (Beta)", "default": false },
+    "gap-spam": { "type": "bool", "name": "Moving Wave Gap Spam", "default": false },
+    "noclip": { "type": "bool", "name": "Noclip", "default": false },
+    "autoclicker-p1": { "type": "bool", "name": "Autoclicker P1", "default": false },
+    "autoclicker-p2": { "type": "bool", "name": "Autoclicker P2", "default": false },
+    "cps": { "type": "int", "name": "Clicks per second", "default": 10, "min": 1, "max": 30 },
+    "extra-clicks": { "type": "bool", "name": "Extra Clicks", "default": false },
+    "2p-link": { "type": "bool", "name": "2P Control Link", "default": false },
+    "delayed-link": { "type": "bool", "name": "Delayed 2P Link", "default": false },
+    "link-delay": { "type": "int", "name": "Link delay (ms)", "default": 100, "min": 10, "max": 1000 }
+  }
 }
